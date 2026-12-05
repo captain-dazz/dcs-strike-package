@@ -4,7 +4,7 @@ A simple mission creator for DCS World. Pick an era, a map, your aircraft and a 
 What it does
 Creates a scripted .miz and saves it straight to your `Saved Games\\\\\\\\DCS\\\\\\\\Missions` folder.
 Choose your mission type: strike, CAS, SEAD, DEAD, CAP, intercept, naval strike and transport.
-Pick era, map and aircraft (early Cold War through modern, blue or red). Only valid combinations are offered.
+Pick era, map and aircraft (WW2, early Cold War through modern, blue or red). Only valid combinations are offered.
 Package of 1-3 flights (for example CAP + SEAD + strike) on one timeline, with AI wingmen and escorts.
 Real weapon loadouts per role and year, set automatically.
 Briefing in your kneeboard: an overview page, a page for each flight with waypoints and timings, plus target and SAM photos. Also exported as a PDF.
