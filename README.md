@@ -9,7 +9,7 @@ Package of 1-3 flights (for example CAP + SEAD + strike) on one timeline, with A
 Real weapon loadouts per role and year, set automatically.
 Briefing in your kneeboard: an overview page, a page for each flight with waypoints and timings, plus target and SAM photos. Also exported as a PDF.
 Active-war or pre-emptive posture, with enemy defences from light to heavy.
-Easy to run: double-click `setup.bat` once, then start the program from the shortcut it creates. No typing commands.
+Easy to run: double-click `install.bat` once, then start the program from the shortcut it creates. No typing commands.
 Screenshots
 Overview page	Flight page
 <img width="1600" height="640" alt="image" src="https://github.com/user-attachments/assets/f715bea9-7060-49bc-abed-d472701b525d" />
@@ -21,7 +21,7 @@ Target photos	SAM photos
 
 Install
 Download the latest zip from Releases and unzip it anywhere.
-Double-click `setup.bat`. It installs Python if you don't have it, then the other pieces it needs.
+Double-click `install.bat`. It installs Python if you don't have it, then the other pieces it needs.
 Open DCS Strike Package from the shortcut on your desktop.
 Choose your options, click Generate .miz, and load the mission in DCS.
 Not found your DCS folder? Run `python -m dcsgen paths` to see what was detected, or put your DCS install path in `dcs\\\\\\\_path.txt`.
