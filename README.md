@@ -42,7 +42,7 @@ A simple mission creator for DCS World. Pick an era, a map, your aircraft and a 
 - **Add aircraft button** for your own mods.
 - **Your aircraft list now matches what you own.** The program reads DCS's own module list, so the AI-only versions DCS installs for everyone (A-6E, F-14B AI, MiG-29 AI, Su-34 AI) are no longer offered. Mods are found in `Saved Games\DCS\Mods` and labelled [mod]. If nothing you own fits, it says "No Available Aircraft".
 - **Terrain checks:** real scans of the Caucasus, Persian Gulf, Marianas, Germany Cold War and Syria keep units out of lakes and off cliffs. Other maps use a rougher guess.
-  (want to help - help get the maps that I dont own properly scanned for issue free unit placement) - The small MapScan program scans it in a few minutes and sends me the result. (link)
+  (want to help - help get the maps that I dont own properly scanned for issue free unit placement) - The small MapScan program scans it in a few minutes and sends me the result. [(link)](https://github.com/captain-dazz/MapScan/releases/tag/v1)
 - **T-45C and A-4E-C carrier missions** switch deck crew off, to avoid the wing-fold problem, and the briefing tells you.
 - **MapScan:** own a map that isn't listed above? The small MapScan program scans it in a few minutes and sends me the result. (link)
 
@@ -55,5 +55,7 @@ Licence: MIT (see the `LICENSE` file).
 ## Known issues
 
 Caucasus, Persian Gulf, Marianas, Germany Cold War and Syria fully scanned for more accurate unit placement I need help from users that have the other maps 
-- The small MapScan program scans it in a few minutes and sends me the result. (link)
+- The small MapScan program scans it in a few minutes and sends me the result. [(link)](https://github.com/captain-dazz/MapScan/releases/tag/v1)
+
+
 This is an early release. Some features have had limited testing in DCS. Helicopter mode is a beta and hasn't been flown in DCS yet.
